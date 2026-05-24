@@ -1,0 +1,36 @@
+.card {
+  width: 320px;
+  background-color: #ffffff; /* Fondo sólido para que no sea transparente */
+  border-radius: 12px;
+  overflow: hidden; /* Corta las esquinas de la imagen para que sigan el radio */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra elegante */
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-body {
+  padding: 16px;
+  color: #333333; /* Texto oscuro y legible */
+}
+
+.card-title {
+  margin: 0 0 8px 0;
+  font-size: 1.4rem;
+}
+
+.card-genre {
+  margin: 0 0 12px 0;
+  color: #666666;
+}
+
+.card-description {
+  margin: 12px 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
